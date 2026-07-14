@@ -78,7 +78,7 @@ El backend sigue una arquitectura en capas:
 **Repositories**: acceso a datos mediante TypeORM.
 
 ## Estructura
-
+```
 src/
 ├── config/ # Datasource de TypeORM
 ├── controllers/ # Controladores HTTP
@@ -89,6 +89,7 @@ src/
 ├── services/ # logica de negocio
 ├── utils/ # Funciones auxiliares
 └── index.ts # Punto de entrada
+```
 
 # Frontend
 
@@ -120,6 +121,7 @@ La aplicación queda disponible en `http://localhost:5173`.
 
 ## Estructura de carpetas
 
+```
 src/
 ├── components/   # Componentes reutilizables
 ├── pages/        # Vistas/paginas de la app
@@ -127,3 +129,4 @@ src/
 ├── App.jsx       # Rutas principales
 ├── index.css     # Estilos de la app
 └── main.jsx      # Punto de entrada
+```

@@ -18,7 +18,7 @@ Si fuera un solo registro mensual, no se podría llevar el registro de entradas 
 
 ## Codigos HTTP y manejo de errores
 
-### 3- ¿Qué código HTTP devolvés cuando se intenta iniciar una sesión para un vehículo con status BLOCKED? ¿Por qué ese y no un 404?
+### 3- ¿Que codigo HTTP devolves cuando se intenta iniciar una sesion para un vehículo con status BLOCKED? ¿Por qué ese y no un 404?
 
 Devuelvo **409 Conflict** (en `session.service.ts`, al detectar `vehicle.status === VehicleStatus.BLOCKED`). No es un 404 porque el vehículo **sí existe** — se encontro en la base. El problema no es que el recurso no exista, sino que su estado actual entra en conflicto con la operación solicitada. 409 comunica exactamente eso: "el recurso existe pero su estado impide la acción".
 
